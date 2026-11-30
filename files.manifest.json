@@ -21,8 +21,8 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "9754bb6f8cf5f3d156c96e8ed1e60d785946d2cd75f1d20d2b9be63c2e9bec06",
-   "size": 234807
+   "sha256": "e82cc21ee362cfeab79ec7dfa9d088bcc6be2f11ed38de2ad4476dec7c73433f",
+   "size": 236106
   },
   "tasklist/apply_update.py": {
    "sha256": "96e05c5ecf128b6decc629e93621072511634c856f9f5282d184898e260d0bb7",
@@ -81,8 +81,8 @@
    "size": 23690
   },
   "tasklist/db.py": {
-   "sha256": "35e6a98f6ffaeab7dd659c0e6a5277a4768da88d58028c3b25da8d5306ea3dde",
-   "size": 153551
+   "sha256": "cad890c8d9771c1950ee4c7021f9ef64990fdb75bd86b3b0f668001602279d0b",
+   "size": 163470
   },
   "tasklist/embedded_icon.py": {
    "sha256": "6e24dab606b1ad04957245f54423963c0622878f150cd84ac947bec02c56869f",
@@ -97,8 +97,8 @@
    "size": 25057
   },
   "tasklist/folders.py": {
-   "sha256": "2a8b9d11d0a8624a76b2398db56a8e93efd19c2462098e23938dc0d20c205355",
-   "size": 15951
+   "sha256": "e9c4fb03a538e1add71a1fb3c5cde189af8ec8d936d82d3eaf2bf65f3f57bb3c",
+   "size": 19527
   },
   "tasklist/fonts.py": {
    "sha256": "60f6837ef86cc877667a4494b1210f6818a32ea000402bee132d6e9efe3f99f9",
@@ -113,16 +113,16 @@
    "size": 12443
   },
   "tasklist/offline.py": {
-   "sha256": "832118f3ca9a71e8f0090547da6605048da32719587a7aa53220964ba6c9fab4",
-   "size": 97294
+   "sha256": "7e598ef40f2d74034a2a6e921e9fbd9253ade4292eb958ccd1f41cac61f4c7e6",
+   "size": 98086
   },
   "tasklist/open_in_tab.ps1": {
    "sha256": "8e5f178d54ee1c9b252d496c9ff2047c3883314811ea7a6143b9904d373f1a5d",
    "size": 7142
   },
   "tasklist/pin_ensure.py": {
-   "sha256": "c424b2520c84e4ce6ec8af7427ea35128c79535a9c9ce1c6edeaee2530be6a7c",
-   "size": 2451
+   "sha256": "ef179143d359bcf7d3250f85df8f4256d9eaf26fc692a56348720e6620f05600",
+   "size": 3155
   },
   "tasklist/quote_import.py": {
    "sha256": "868e708d4429cd5c5248a7888e0e3462dd943d504867d067ab55ed90cf624794",
@@ -141,20 +141,20 @@
    "size": 4195
   },
   "tasklist/taskbar.py": {
-   "sha256": "c6b44e93532a79e0049a3a88b1a0a98cf56db83dff73244159b4f6283a777ab4",
-   "size": 69636
+   "sha256": "7a706cfe7b78bcd53cd7b46b234ccc2c30857ea533e9f89881afd24f6ca2bb5d",
+   "size": 80467
   },
   "tasklist/themes.py": {
-   "sha256": "78698ec6ae805ddc950f46c0299fcdd092398f557861f269bbc3a0682062c948",
-   "size": 116610
+   "sha256": "0b988eadc3fa399ba871b0a724e37b8097942b84717dfdcfbdfff218ffd754a2",
+   "size": 119934
   },
   "tasklist/toast.py": {
    "sha256": "e155d75a909d7f5b3ee957c849c9b2427358027990422eb25447f259315f1897",
    "size": 10797
   },
   "tasklist/ui.py": {
-   "sha256": "3ee213c3fcc3e5837661164398e9d94d97b06c6b468fc8870b175502cda762b2",
-   "size": 1400734
+   "sha256": "c02715b04dce916f972a25cdf89108f5984f87dd4d2732bed0e6ffd5542aa4b3",
+   "size": 1424888
   },
   "tasklist/updater.py": {
    "sha256": "a527245da1d09ff5006bc5cd87e07d986f65209769c0599817681a7a3bcf3a17",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "1d49cd986795fe40188e86e4429272eae0348f062e580b4e80972c53c04adac2",
+   "sha256": "c5bfcf61cf5cc8a0d5e1de9059e717541d8865851d9b965f8eb6d2381d81c71f",
    "size": 7
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.88"
+ "version": "1.9.89"
 }
