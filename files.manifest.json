@@ -21,8 +21,8 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "e82cc21ee362cfeab79ec7dfa9d088bcc6be2f11ed38de2ad4476dec7c73433f",
-   "size": 236106
+   "sha256": "f38a356ca91d3177744ba5aeb69276518ea487045fdfb7763ae11bfab2fe52f6",
+   "size": 237110
   },
   "tasklist/apply_update.py": {
    "sha256": "96e05c5ecf128b6decc629e93621072511634c856f9f5282d184898e260d0bb7",
@@ -77,12 +77,12 @@
    "size": 190120
   },
   "tasklist/datahome.py": {
-   "sha256": "b5e3ec218e615609d112933e5a1f3f22df38b2fcaed175d9a309a1f9792f67f1",
-   "size": 23690
+   "sha256": "8c1a461bd9c20836f3de4e436365ecb88585d3e631572f48d82c15e2ab515ba5",
+   "size": 28700
   },
   "tasklist/db.py": {
-   "sha256": "cad890c8d9771c1950ee4c7021f9ef64990fdb75bd86b3b0f668001602279d0b",
-   "size": 163470
+   "sha256": "e744e8c37041c772bf3a7548974a711f1f9b3fad8088f3a249825ae47633bf9b",
+   "size": 164909
   },
   "tasklist/embedded_icon.py": {
    "sha256": "6e24dab606b1ad04957245f54423963c0622878f150cd84ac947bec02c56869f",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "c5bfcf61cf5cc8a0d5e1de9059e717541d8865851d9b965f8eb6d2381d81c71f",
+   "sha256": "bd3a8f182204800f6031b2b4c5590883c1d7d7965cd57e4d2070eaa5213aa474",
    "size": 7
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.89"
+ "version": "1.9.90"
 }
