@@ -21,7 +21,7 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "f38a356ca91d3177744ba5aeb69276518ea487045fdfb7763ae11bfab2fe52f6",
+   "sha256": "24eeffe864e9c09a9487f8b1ad8a57756a5c304142b39dd4e8365f7223eeba9c",
    "size": 237110
   },
   "tasklist/apply_update.py": {
@@ -145,8 +145,8 @@
    "size": 80467
   },
   "tasklist/themes.py": {
-   "sha256": "0b988eadc3fa399ba871b0a724e37b8097942b84717dfdcfbdfff218ffd754a2",
-   "size": 119934
+   "sha256": "06ec23adb24818b3e9158b10070ae96a006daa66453d6c031b1708fcc9149cc1",
+   "size": 121945
   },
   "tasklist/toast.py": {
    "sha256": "e155d75a909d7f5b3ee957c849c9b2427358027990422eb25447f259315f1897",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "bd3a8f182204800f6031b2b4c5590883c1d7d7965cd57e4d2070eaa5213aa474",
+   "sha256": "e134998cfd6dd6b169063f0b5f579a22de2d290145cc108cd3dff623926beda1",
    "size": 7
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.90"
+ "version": "1.9.91"
 }
