@@ -21,12 +21,12 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "2b52fcacf0eb584ef037ef53fd6d65f26dec176221592819a27edee830633c23",
+   "sha256": "78cd910136d39d633b866dba34e7a881c797dfd511382a20beb8accc4cd1933c",
    "size": 242452
   },
   "tasklist/apply_update.py": {
-   "sha256": "4f26870104dac666fc0567e5490cc3b6f4cbfb59d9787ceac5e778bdb7ee9aa7",
-   "size": 56973
+   "sha256": "c15b2d2cd59fb17a1e463326594e19d2290052b809e37c69a7da711d861c6597",
+   "size": 59929
   },
   "tasklist/assets/Inter-Bold.ttf": {
    "sha256": "e0b3cad6de618fb83ef2dec26499beb6011a90971090a63dcf904670e13c53ec",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "3fe5444e0b73626523de0b4837edaf6eade1613d8f7677645081e75306122bfa",
+   "sha256": "975a02796846b7d9dc6e43542e2c1fdbdae06a1ff29a2f1892fbbf9eadd8e5d5",
    "size": 6
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.97"
+ "version": "1.9.98"
 }
