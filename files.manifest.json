@@ -21,8 +21,8 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "2901af4b2478182180ff4886fb1e1b8a32c76256364b33606ee51a6d4b25b833",
-   "size": 242452
+   "sha256": "eacb651a0560bbbfe10edd504e3ddffc6f86bcd29da92e3634729b4a0b1465b6",
+   "size": 242453
   },
   "tasklist/apply_update.py": {
    "sha256": "c15b2d2cd59fb17a1e463326594e19d2290052b809e37c69a7da711d861c6597",
@@ -73,16 +73,16 @@
    "size": 12745
   },
   "tasklist/dashboard.py": {
-   "sha256": "73c8bc64d8d28e7fad96a0abf5d218c71464ef896c35604dfc29fddeae434362",
-   "size": 190120
+   "sha256": "02adf78eae2f6d1114251c12f3e4fb79bb4a74499414df0576bfaf02eb4af6ff",
+   "size": 190501
   },
   "tasklist/datahome.py": {
    "sha256": "8c1a461bd9c20836f3de4e436365ecb88585d3e631572f48d82c15e2ab515ba5",
    "size": 28700
   },
   "tasklist/db.py": {
-   "sha256": "e744e8c37041c772bf3a7548974a711f1f9b3fad8088f3a249825ae47633bf9b",
-   "size": 164909
+   "sha256": "d16c03e03a809040e2e0e6162b8969991d9dc54c61668a0fdf9dcbbd5adaf524",
+   "size": 165539
   },
   "tasklist/embedded_icon.py": {
    "sha256": "6e24dab606b1ad04957245f54423963c0622878f150cd84ac947bec02c56869f",
@@ -153,8 +153,8 @@
    "size": 10797
   },
   "tasklist/ui.py": {
-   "sha256": "878f7921dd7164fe022360ab9a8d3f51e94882f88f56b07f11e35591e308d6e8",
-   "size": 1432188
+   "sha256": "eddcccd43e9aed8100b515a1819488464ce1fa4299e1c0fa680a71e07b7f3b4a",
+   "size": 1434922
   },
   "tasklist/updater.py": {
    "sha256": "a527245da1d09ff5006bc5cd87e07d986f65209769c0599817681a7a3bcf3a17",
@@ -165,13 +165,13 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "76cce533d533fcba7529e4ec3c240e35de1a0878d2f7d1bc3f6707f949c81b02",
-   "size": 6
+   "sha256": "3f408580eb3b50197c2bfb68c04371eb27d08afea8b545698e3b2508c3cf03da",
+   "size": 7
   }
  },
  "python": {
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.99"
+ "version": "1.9.100"
 }
