@@ -21,12 +21,12 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "4031fff50ef944e0e7b78dd5b264352ef8027e88c31dbaacda7af5dba5d413b3",
-   "size": 239257
+   "sha256": "2b52fcacf0eb584ef037ef53fd6d65f26dec176221592819a27edee830633c23",
+   "size": 242452
   },
   "tasklist/apply_update.py": {
-   "sha256": "96e05c5ecf128b6decc629e93621072511634c856f9f5282d184898e260d0bb7",
-   "size": 41812
+   "sha256": "4f26870104dac666fc0567e5490cc3b6f4cbfb59d9787ceac5e778bdb7ee9aa7",
+   "size": 56973
   },
   "tasklist/assets/Inter-Bold.ttf": {
    "sha256": "e0b3cad6de618fb83ef2dec26499beb6011a90971090a63dcf904670e13c53ec",
@@ -141,8 +141,8 @@
    "size": 4195
   },
   "tasklist/taskbar.py": {
-   "sha256": "d72baa8e4b758d47ecd1736efe95df40bc7f7f9181de046b315387db651a8cb8",
-   "size": 84935
+   "sha256": "63c583c16391c000e64b7a69e7a33be7124efc9b5ebb9b92d9f3b2a0bc204ae2",
+   "size": 91009
   },
   "tasklist/themes.py": {
    "sha256": "06ec23adb24818b3e9158b10070ae96a006daa66453d6c031b1708fcc9149cc1",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "e4edf7878244cf13388b40e5ee67f93e8eecebc2fb1d167a129f4d385e601692",
+   "sha256": "3fe5444e0b73626523de0b4837edaf6eade1613d8f7677645081e75306122bfa",
    "size": 6
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.96"
+ "version": "1.9.97"
 }
