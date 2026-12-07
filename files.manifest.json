@@ -21,8 +21,8 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "8f6a24c4f688703438897b9350dcea32401d7b00c004c1adf18780e9094e6e6c",
-   "size": 237110
+   "sha256": "76437c3e0c2df247b3ce267738457c805c127509b2da30f3b28cfd993d59023a",
+   "size": 237682
   },
   "tasklist/apply_update.py": {
    "sha256": "96e05c5ecf128b6decc629e93621072511634c856f9f5282d184898e260d0bb7",
@@ -141,8 +141,8 @@
    "size": 4195
   },
   "tasklist/taskbar.py": {
-   "sha256": "7a706cfe7b78bcd53cd7b46b234ccc2c30857ea533e9f89881afd24f6ca2bb5d",
-   "size": 80467
+   "sha256": "d72baa8e4b758d47ecd1736efe95df40bc7f7f9181de046b315387db651a8cb8",
+   "size": 84935
   },
   "tasklist/themes.py": {
    "sha256": "06ec23adb24818b3e9158b10070ae96a006daa66453d6c031b1708fcc9149cc1",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "41e289d27d35333e90e54bb4fc05f1d3e59f00486eb4356c00cb5904648de112",
+   "sha256": "964434c7cba9042d73bcf6964d4d959f614c3094405f538524cb77431afb7638",
    "size": 6
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.93"
+ "version": "1.9.94"
 }
