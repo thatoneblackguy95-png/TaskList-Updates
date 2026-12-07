@@ -21,7 +21,7 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "78cd910136d39d633b866dba34e7a881c797dfd511382a20beb8accc4cd1933c",
+   "sha256": "2901af4b2478182180ff4886fb1e1b8a32c76256364b33606ee51a6d4b25b833",
    "size": 242452
   },
   "tasklist/apply_update.py": {
@@ -153,8 +153,8 @@
    "size": 10797
   },
   "tasklist/ui.py": {
-   "sha256": "1c7a11c06e2dc7be916cb0ee94bd5f8487f4765afba8be037ee6af6f1cd74470",
-   "size": 1429464
+   "sha256": "878f7921dd7164fe022360ab9a8d3f51e94882f88f56b07f11e35591e308d6e8",
+   "size": 1432188
   },
   "tasklist/updater.py": {
    "sha256": "a527245da1d09ff5006bc5cd87e07d986f65209769c0599817681a7a3bcf3a17",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "975a02796846b7d9dc6e43542e2c1fdbdae06a1ff29a2f1892fbbf9eadd8e5d5",
+   "sha256": "76cce533d533fcba7529e4ec3c240e35de1a0878d2f7d1bc3f6707f949c81b02",
    "size": 6
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.98"
+ "version": "1.9.99"
 }
