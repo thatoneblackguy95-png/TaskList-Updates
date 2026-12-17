@@ -21,7 +21,7 @@
    "size": 99
   },
   "tasklist/app.py": {
-   "sha256": "79de19b0aa75531b204bda291bf574cf4a151c7175abf9550bbffba996f5cbe1",
+   "sha256": "24515bec34cda7eb54037e811d603fb4809b0973108fddb00ce933aa9012b527",
    "size": 257759
   },
   "tasklist/apply_update.py": {
@@ -77,12 +77,12 @@
    "size": 192799
   },
   "tasklist/datahome.py": {
-   "sha256": "8c1a461bd9c20836f3de4e436365ecb88585d3e631572f48d82c15e2ab515ba5",
-   "size": 28700
+   "sha256": "c4b0e8afef4de569ae7c44229b9ff12259ed8da64c8ee755f638980f34e4aa64",
+   "size": 31077
   },
   "tasklist/db.py": {
-   "sha256": "6f0aefc7e267f67aa3453da5dc45f9282b7fe675fe841d7565cb42cb65936e5f",
-   "size": 165759
+   "sha256": "9ae03d8c5d4997e73e1f1d0d865e6b12cf93a4de1109da2271696693961aa78e",
+   "size": 172550
   },
   "tasklist/embedded_icon.py": {
    "sha256": "6e24dab606b1ad04957245f54423963c0622878f150cd84ac947bec02c56869f",
@@ -113,8 +113,8 @@
    "size": 12443
   },
   "tasklist/offline.py": {
-   "sha256": "5f15ab6fb0e78fc6e5298cf0b4ab273fbdc886a7161392a32177c386995263b7",
-   "size": 103517
+   "sha256": "a6805c78dadd77e4d6b95e5fd151dcc36ed4b19c53aa0e31af26347ddd900c32",
+   "size": 353968
   },
   "tasklist/open_in_tab.ps1": {
    "sha256": "8e5f178d54ee1c9b252d496c9ff2047c3883314811ea7a6143b9904d373f1a5d",
@@ -153,8 +153,8 @@
    "size": 10797
   },
   "tasklist/ui.py": {
-   "sha256": "389e0857c8518e7212719b9edf26767f590bf5b25b902b167c9d0d3bb265a8c6",
-   "size": 1461048
+   "sha256": "3ef0df4f112d082cb9482d6dacb726a1f4a9ef25d432750c3628d29fcb7d89a4",
+   "size": 1479889
   },
   "tasklist/updater.py": {
    "sha256": "a527245da1d09ff5006bc5cd87e07d986f65209769c0599817681a7a3bcf3a17",
@@ -165,7 +165,7 @@
    "size": 3255
   },
   "version.txt": {
-   "sha256": "5ee5eea4a346a00647f4e512a07b54dc408ee0612f0b467a341916831ceacf42",
+   "sha256": "ea6a1fcdfe7bc8d7ee2c65a2a63213b62095712712416f1e9ca932ea6d1d26ed",
    "size": 8
   }
  },
@@ -173,5 +173,5 @@
   "count": 0,
   "key_files": {}
  },
- "version": "1.9.103"
+ "version": "1.9.104"
 }
